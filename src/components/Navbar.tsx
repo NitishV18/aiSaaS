@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const LINKS = [
   { name: "Platform", href: "#platform" },
+  { name: "Models", href: "/models" },
   { name: "Solutions", href: "#solutions" },
   { name: "Pricing", href: "#pricing" },
   { name: "Resources", href: "#resources" },

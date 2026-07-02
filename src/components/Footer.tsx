@@ -23,6 +23,7 @@ export default function Footer() {
         <div className="flex flex-col gap-3">
           <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Product</h4>
           <a href="#platform" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Platform</a>
+          <a href="/models" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Model Registry</a>
           <a href="#solutions" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Solutions</a>
           <a href="#pricing" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Pricing</a>
           <a href="#security" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Security</a>
