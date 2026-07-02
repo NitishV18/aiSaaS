@@ -10,7 +10,7 @@ const LINKS = [
   { name: "Pricing", href: "#pricing" },
   { name: "Resources", href: "#resources" },
   { name: "Developers", href: "#developers" },
-  { name: "About", href: "#about" },
+  { name: "About", href: "/about" },
 ];
 
 export default function Navbar() {
