@@ -39,11 +39,13 @@ export default function Footer() {
 
         {/* Legal Links */}
         <div className="flex flex-col gap-3">
-          <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Legal</h4>
-          <a href="#privacy" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Privacy Policy</a>
-          <a href="#terms" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Terms of Service</a>
-          <a href="#compliance" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Compliance</a>
-          <a href="#sla" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">SLA</a>
+          <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Legal & Compliance</h4>
+          <a href="/privacy" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Privacy Policy</a>
+          <a href="/terms" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Terms of Service</a>
+          <a href="/dpdp" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">DPDP India Act</a>
+          <a href="/liability" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Company Liability</a>
+          <a href="/fair-use" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Fair Use Policy</a>
+          <a href="/refund" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Refund Policy</a>
         </div>
       </div>
 
