@@ -544,8 +544,8 @@ export default function DemoPage() {
               <div className="space-y-4">
                 <h3 className="text-sm font-bold text-slate-250">Currently Synced Collections</h3>
                 <div className="bg-slate-900 border border-slate-800 rounded-2xl divide-y divide-slate-800/80">
-                  {kbFiles.map((file) => (
-                    <div key={file.name} className="flex items-center justify-between p-4 text-xs">
+                  {kbFiles.map((file, i) => (
+                    <div key={file.name + i} className="flex items-center justify-between p-4 text-xs">
                       <div className="flex items-center gap-3">
                         <FileText className="h-4.5 w-4.5 text-slate-500" />
                         <div>
