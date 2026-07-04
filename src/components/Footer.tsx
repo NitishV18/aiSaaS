@@ -32,8 +32,8 @@ export default function Footer() {
         {/* Company Links */}
         <div className="flex flex-col gap-3">
           <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Company</h4>
-          <a href="#about" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">About Us</a>
-          <a href="#careers" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Careers</a>
+          <a href="/about" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">About Us</a>
+          <a href="/careers" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Careers</a>
           <a href="#blog" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Blog</a>
           <a href="#press" className="text-xs text-slate-500 hover:text-slate-900 transition-colors font-medium">Press</a>
         </div>
